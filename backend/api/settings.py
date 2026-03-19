@@ -37,6 +37,9 @@ INSTALLED_APPS = [
     
     'rest_framework',
    'rest_framework_simplejwt',
+   
+   
+   'jobhandler.apps.JobhandlerConfig',
     
     'django.contrib.admin',
     'django.contrib.auth',
@@ -45,10 +48,6 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     
-    
-    
-    
-    'jobhandler',
     
 ]
 

@@ -1,5 +1,6 @@
 from rest_framework import serializers
-from .models import Job
+from .models import Job,Profile
+
 
 
 class JobSerializer(serializers.ModelSerializer):
@@ -16,4 +17,15 @@ class JobSerializer(serializers.ModelSerializer):
         ]
 
         read_only_fields = ["id", "applied_date"]
+        
+
+
+
+
+class ProfileSerializer(serializers.ModelSerializer):
+
+    class Meta:
+        model = Profile
+        fields = "__all__"
+        read_only_fields = ["user"]        
     

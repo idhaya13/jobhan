@@ -17,7 +17,8 @@ Including another URLconf
 from django.urls import path, include
 from rest_framework.routers import DefaultRouter
 
-from jobhandler.views import signup, login, JobViewSet
+from jobhandler.views import signup, login, JobViewSet,ProfileView
+
 
 
 router = DefaultRouter()
@@ -31,5 +32,6 @@ urlpatterns = [
     path("login/", login),
 
     path("", include(router.urls)),
+    path("profile/", ProfileView.as_view()),
 
 ]
